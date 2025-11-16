@@ -1,0 +1,20 @@
+{
+  "checkComplexity": true,
+  "checkSecurity": true,
+  "checkBestPractices": true,
+  "checkDocumentation": true,
+  "maxComplexity": 10,
+  "ignorePaths": [
+    "node_modules",
+    "dist",
+    "build",
+    ".git",
+    "__pycache__"
+  ],
+  "severityLevels": {
+    "CRITICAL": "🔴",
+    "HIGH": "🟠",
+    "MEDIUM": "🟡",
+    "LOW": "🟢"
+  }
+}
